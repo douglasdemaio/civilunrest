@@ -81,6 +81,18 @@
     }
     .btn-secondary:hover { background: var(--gold); color: var(--bg-dark); }
 
+    .btn-rules {
+      display: inline-block; background: var(--gold); color: var(--bg-dark);
+      padding: 16px 48px; border: 2px solid var(--gold); border-radius: 4px;
+      font-family: 'Oswald', sans-serif; font-size: 1.3em; font-weight: 700;
+      text-transform: uppercase; letter-spacing: 2px; cursor: pointer;
+      text-decoration: none; transition: all 0.2s;
+    }
+    .btn-rules:hover { background: #f5d06b; transform: translateY(-2px); box-shadow: 0 4px 20px rgba(212,175,55,0.4); }
+
+    nav .rules-btn { background: transparent; color: var(--gold); padding: 10px 18px; border: 2px solid var(--gold); border-radius: 4px; font-family: 'Oswald', sans-serif; font-size: 0.9em; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; text-decoration: none; transition: all 0.2s; }
+    nav .rules-btn:hover { background: var(--gold); color: var(--bg-dark); }
+
     /* ===== SECTIONS ===== */
     section { padding: 80px 24px; max-width: 960px; margin: 0 auto; }
     section h2 { font-size: 2.2em; color: var(--gold); text-align: center; margin-bottom: 40px; letter-spacing: 2px; }
@@ -179,6 +191,8 @@
     @media (max-width: 600px) {
       nav { padding: 10px 16px; }
       nav .brand span { display: none; }
+      nav .nav-actions { gap: 6px; }
+      nav .play-btn, nav .rules-btn { padding: 8px 10px; font-size: 0.8em; }
       section { padding: 60px 16px; }
     }
   </style>
@@ -193,6 +207,7 @@
     </a>
     <div class="nav-actions">
       <a href="game/" class="play-btn">Play Online</a>
+      <a href="rules.pdf" class="rules-btn" download>Rule Handbook</a>
       <form action="https://www.thegamecrafter.com/checkout/sku/53265CA6-5CAD-11F0-821A-C4C3EF7A371D" method="POST" class="buy-form"><button type="submit" class="buy-btn">Buy Civil Unrest</button></form>
     </div>
   </nav>
@@ -206,6 +221,7 @@
     <div class="cta-group">
       <a href="game/" class="btn-primary">Play Free Online</a>
       <form action="https://www.thegamecrafter.com/checkout/sku/53265CA6-5CAD-11F0-821A-C4C3EF7A371D" method="POST" class="buy-form"><button type="submit" class="btn-primary">Buy Civil Unrest</button></form>
+      <a href="rules.pdf" class="btn-rules" download>Rule Handbook</a>
       <a href="#how-to-play" class="btn-secondary">Learn More</a>
     </div>
   </section>
@@ -319,18 +335,20 @@
     <hr class="divider"/>
     <p class="about-text">
       Expansion decks add new events without changing the core rules of movement, unrest, collapse, or victory.
-      Each expansion below explains when its cards are drawn.
+      Every addition — America, Banana Republic, and future decks — uses the same two ways to play: add it to the
+      fist-icon draws and draw a card when you land on a fist (safety) space, or use it as a standalone deck drawn
+      on every colored space until it runs out (then reshuffle). Agree on the mode before you start.
     </p>
     <div class="expansion-grid">
       <div class="expansion-card">
         <div class="expansion-badge">EXPANSION PACK</div>
         <h3>Civil Unrest: America</h3>
         <p class="expansion-desc">
-          Add a high-stakes deck that introduces political turmoil unique to the Americas. Corruption, cartel spillover, election chaos, and regional power struggles — drawn whenever you land on a fist icon. Same core rules, amplified tension.
+          Add a high-stakes deck that introduces political turmoil unique to the Americas. Corruption, cartel spillover, election chaos, and regional power struggles — played in either mode: drawn on fist-icon landings, or as a standalone deck on every colored space. Same core rules, amplified tension.
         </p>
         <ul class="expansion-features">
           <li>🇺🇸 America-themed event cards</li>
-          <li>✊ Triggered by fist icon landings</li>
+          <li>✊ Fist-icon draws or a standalone deck</li>
           <li>🔥 Intensifies crises across all six categories</li>
           <li>🧩 Seamless integration — no rule changes</li>
         </ul>
@@ -344,12 +362,12 @@
         <div class="expansion-badge">45-CARD DECK</div>
         <h3>Civil Unrest: Banana Republic</h3>
         <p class="expansion-desc">
-          A 45-card deck that drops you into a banana republic — a foreign fruit company owns the land, the army protects its interests, and reform is always one coup away. In the physical game, add it to fist-icon draws like America. In the digital edition, it can instead replace all six color decks: every colored space draws a Banana Republic card using that space's circle value.
+          A 45-card deck that drops you into a banana republic — a foreign fruit company owns the land, the army protects its interests, and reform is always one coup away. Play it either way: add it to fist-icon draws like America, or use it as a standalone deck replacing all six color decks — every colored space draws a Banana Republic card using that space's circle value, then the spent cards reshuffle. Both options work in the physical and digital games.
         </p>
         <ul class="expansion-features">
           <li>🍌 45-card event deck</li>
-          <li>✊ Physical game: drawn on fist icons like America</li>
-          <li>🔄 Digital edition: standalone deck replaces the six color decks</li>
+          <li>✊ Fist-icon draws like America</li>
+          <li>🔄 Standalone deck replaces the six color decks</li>
           <li>🏛️ Fruit companies, coups, junta rule, land reform</li>
         </ul>
         <div class="expansion-cta">
@@ -366,6 +384,7 @@
     <p>Get the base game — then supercharge it with the America expansion or the Banana Republic deck.</p>
     <div class="cta-group">
       <form action="https://www.thegamecrafter.com/checkout/sku/53265CA6-5CAD-11F0-821A-C4C3EF7A371D" method="POST" class="buy-form"><button type="submit" class="btn-primary">Buy Civil Unrest</button></form>
+      <a href="rules.pdf" class="btn-rules" download>Rule Handbook</a>
       <a href="game/" class="btn-secondary">Play Free Online</a>
     </div>
   </section>
@@ -373,7 +392,7 @@
   <!-- FOOTER -->
   <footer>
     <p>&copy; 2025 Civil Unrest. All rights reserved.</p>
-    <p>Play the <a href="game/">Digital Edition</a> &bull; <a href="https://www.thegamecrafter.com/games/civil-unrest1" target="_blank" rel="noopener">Order the Physical Game</a></p>
+    <p>Play the <a href="game/">Digital Edition</a> &bull; <a href="https://www.thegamecrafter.com/games/civil-unrest1" target="_blank" rel="noopener">Order the Physical Game</a> &bull; <a href="rules.pdf" download>Rule Handbook</a></p>
     <p>Contact: <a href="mailto:douglas.demaio@gmail.com">douglas.demaio@gmail.com</a></p>
   </footer>
 

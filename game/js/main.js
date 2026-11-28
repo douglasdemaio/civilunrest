@@ -447,9 +447,9 @@
       "<li><b>Green</b> Economic · <b>Yellow</b> Natural Disasters · <b>Blue</b> Civil Discord · <b>Purple</b> Global Interference · <b>Orange</b> Demographics · <b>Red</b> Reform.</li>" +
         "<li><b>Red reform cards</b> reduce unrest; some may be held and played on later turns.</li>" +
         "<li><b>+→ spaces</b> (one per color): the first to land may purchase for +10 unrest, then award +5 to another; if declined, later landers may award +2.</li>" +
-        "<li><b>Expansions:</b> add new events without changing movement, unrest scoring, collapse, or victory.</li>" +
-        "<li><b>Civil Unrest: America:</b> mix its cards into the color decks; fist spaces draw from that combined deck. Without it, fist spaces are relief spaces.</li>" +
-        "<li><b>Civil Unrest: Banana Republic:</b> 45 cards using normal scoring. Physical game: add them to fist-icon draws like America. Digital edition: the option swaps in a standalone deck — every colored space draws a Banana card, using that space's circle value.</li>" +
+        "<li><b>Expansions:</b> every addition uses normal scoring; only the draw method changes. Choose one mode before play: <b>fist-space draw</b> (land on a fist space to draw one card) or <b>standalone deck</b> (draw on every colored space using that space's circle value, reshuffling spent cards when the deck runs out). Red/reform cards still reduce unrest; without an addition, fist spaces are relief spaces.</li>" +
+        "<li><b>Civil Unrest: America:</b> playable in either mode — fist-icon draws or a standalone deck.</li>" +
+        "<li><b>Civil Unrest: Banana Republic:</b> 45 cards using normal scoring; playable in either mode, with every colored space drawing from the standalone deck.</li>" +
         "<li><b>Collapse:</b> reach 100 unrest and you're eliminated.</li>" +
         "<li><b>Optional:</b> Reform Victory, Tyrant Victory, Crisis Mode, Two Dice Economy.</li>" +
       "</ul>" +
