@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://civil-unrest-game.com/sitemap.xml

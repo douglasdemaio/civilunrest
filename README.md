@@ -3,8 +3,8 @@
 Where Risk Meets Monopoly. A tabletop board game for 1–6 players, ages 14+, built
 for everyone — and designed with everyone.
 
-- **Website:** https://douglasdemaio.github.io/civilunrest
-- **Play online (free):** https://douglasdemaio.github.io/civilunrest/game
+- **Website:** https://civil-unrest-game.com/
+- **Play online (free):** https://civil-unrest-game.com/game/
 - **Physical game:** https://www.thegamecrafter.com/games/civil-unrest1
 - **America expansion:** https://www.thegamecrafter.com/games/civil-unrest:-america
 
